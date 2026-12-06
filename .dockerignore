@@ -1,0 +1,16 @@
+.git
+.gitignore
+.venv
+venv
+env
+.env
+.env.*
+__pycache__
+*.pyc
+*.csv
+*.parquet
+input/
+output/
+evidencias/
+.vscode/
+README.md
